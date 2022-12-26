@@ -10,7 +10,7 @@
 (資料: http://echoes.hak.hokkyodai.ac.jp/db/281/node5.html)
 
 
-# PIPEX 実装のアイディア
+~~# PIPEX 実装のアイディア
 まず，pipex というプログラムは， コマンドライン引数で渡されるものが決まっている， と仮定していいのであればargv[1]で渡されたファイル名をオープンするということをできると思います。
 ```
 #include <stdio.h>
@@ -24,4 +24,4 @@ int main(int argc, char **argv)
 }
 ```
 
-<img width="589" alt="スクリーンショット 2022-12-26 21 54 32" src="https://user-images.githubusercontent.com/92190938/209551315-5eb00255-f6ed-41a9-a2f8-3801d5c21aa1.png">
+<img width="589" alt="スクリーンショット 2022-12-26 21 54 32" src="https://user-images.githubusercontent.com/92190938/209551315-5eb00255-f6ed-41a9-a2f8-3801d5c21aa1.png">~~
