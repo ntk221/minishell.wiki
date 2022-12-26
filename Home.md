@@ -1,1 +1,1 @@
-Welcome to the mini_mini_shell wiki!
+Welcome to the minishell wiki!
