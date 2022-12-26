@@ -8,3 +8,18 @@
 上の例では， `grep`コマンドの標準入力に， ファイルを接続しています。**デフォルトでは，プロセスの標準入出力は端末に接続されているため，端末のことを標準入力であると混同してしまうことが起きるのではないか，というのが knitta が考えていることです**。
 
 (資料: http://echoes.hak.hokkyodai.ac.jp/db/281/node5.html)
+
+
+# PIPEX 実装のアイディア
+まず，pipex というプログラムは， コマンドライン引数で渡されるものが決まっている， と仮定していいのであればargv[1]で渡されたファイル名をオープンするということをできると思います。
+```
+#include <stdio.h>
+#include <fcntl.h>
+
+int main(int argc, char **argv)
+{
+  int fd;
+  fd = open(argv[1], O_RDONLY);
+  printf("%d\n", fd);
+}
+```
