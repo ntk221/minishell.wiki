@@ -30,7 +30,7 @@ int main(void)
        printf("子プロセスでーす i=%d\n", i);
     }
   }
-  else
+  else //親プロセスの場合
   {
     for(i = 0; i < 10; i++)
     {
