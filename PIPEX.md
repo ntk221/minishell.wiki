@@ -29,6 +29,7 @@ int main(int argc, char **argv)
 # 出力リダイレクションしてみる
 ここで次に まずは**標準出力としてファイルを接続する**ということからやってみたいです(pipexは読み込まなくちゃいけないんだけど)。
 ```
+// 参考url: https://people.cs.rutgers.edu/~pxk/416/notes/c-tutorials/dup2.html
 #include <stdlib.h>
 #include <stdio.h>
 #include <fcntl.h>
