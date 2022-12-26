@@ -23,3 +23,5 @@ int main(int argc, char **argv)
   printf("%d\n", fd);
 }
 ```
+
+<img width="589" alt="スクリーンショット 2022-12-26 21 54 32" src="https://user-images.githubusercontent.com/92190938/209551315-5eb00255-f6ed-41a9-a2f8-3801d5c21aa1.png">
