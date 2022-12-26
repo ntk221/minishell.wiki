@@ -54,3 +54,9 @@ int main(int argc, char **argv)
 	return 0;
 }
 ```
+
+`dup`というシステムコールを呼ぶことで， 新しく open したファイルと， このプロセスの標準出力を紐づけて，出力リダイレクションしています。
+<img width="598" alt="スクリーンショット 2022-12-26 22 09 16" src="https://user-images.githubusercontent.com/92190938/209552434-0833035c-1dc5-48c2-945a-d017f8596ffc.png">
+
+第一部完
+
