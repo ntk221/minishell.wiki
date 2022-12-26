@@ -26,7 +26,7 @@ int main(int argc, char **argv)
 <img width="597" alt="スクリーンショット 2022-12-26 22 05 06" src="https://user-images.githubusercontent.com/92190938/209552090-48ce0416-ce46-410c-bd2e-78c92b970e33.png">
 
 
-#出力リダイレクションしてみる
+# 出力リダイレクションしてみる
 ここで次に まずは**標準出力としてファイルを接続する**ということからやってみたいです(pipexは読み込まなくちゃいけないんだけど)。
 ```
 #include <stdlib.h>
