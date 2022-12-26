@@ -27,14 +27,14 @@ int main(void)
   {
     for(i = 0; i < 10; i++)
     {
-       printf("子プロセスでーす i=%d\n", i);
+       printf("ぼく，子プロセスでーす i=%d\n", i);
     }
   }
   else //親プロセスの場合
   {
     for(i = 0; i < 10; i++)
     {
-       printf("親プロセスです i=%d\n", i);
+       printf("わたしは，親プロセスです i=%d\n", i);
     }
   }
   return (0);
