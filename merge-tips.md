@@ -1,0 +1,12 @@
+# merge 戦略
+
+たまに， main を 自身の開発ブランチに merge したい時が起きる。こういう時は，私は
+
+`git checkout -b main origin/main`
+
+で，ローカル上にリモートの最新の main ブランチを持ってきてから
+
+`git checkout <開発ブランチ>`
+`git merge main`
+
+とします。もっといいやり方調査していきましょー。
