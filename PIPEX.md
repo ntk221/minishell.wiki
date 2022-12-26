@@ -10,7 +10,7 @@
 (資料: http://echoes.hak.hokkyodai.ac.jp/db/281/node5.html)
 
 
-~~# PIPEX 実装のアイディア
+# PIPEX 実装のアイディア
 まず，pipex というプログラムは， コマンドライン引数で渡されるものが決まっている， と仮定していいのであればargv[1]で渡されたファイル名をオープンするということをできると思います。
 ```
 #include <stdio.h>
@@ -23,5 +23,33 @@ int main(int argc, char **argv)
   printf("%d\n", fd);
 }
 ```
+<img width="597" alt="スクリーンショット 2022-12-26 22 05 06" src="https://user-images.githubusercontent.com/92190938/209552090-48ce0416-ce46-410c-bd2e-78c92b970e33.png">
 
-<img width="589" alt="スクリーンショット 2022-12-26 21 54 32" src="https://user-images.githubusercontent.com/92190938/209551315-5eb00255-f6ed-41a9-a2f8-3801d5c21aa1.png">~~
+
+
+ここで次に まずは**標準出力としてファイルを接続する**ということからやってみたいです(pipexは読み込まなくちゃいけないんだけど)。
+```
+#include <stdlib.h>
+#include <stdio.h>
+#include <fcntl.h>
+#include <unistd.h>
+
+int main(int argc, char **argv)
+{
+	int	pid, status;
+	int	newfd;
+
+	newfd = open("./test.txt", O_WRONLY, 0666);
+
+	if (newfd < 0)
+	{
+		fprintf(stderr, "failed to open file");
+		exit(1);
+	}
+	close(1);
+	dup2(newfd, 1);
+	write(1, "Hello World!", 13);
+	close(newfd);
+	return 0;
+}
+```
