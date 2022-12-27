@@ -44,7 +44,7 @@ grep "$PATH" path.txt
 ```
 は，
 ```
-[grep] ["] [$] [PATH] [path.txt]
+[grep] ["] [$] [PATH] ["] [path.txt]
 
 ```
 となる？
